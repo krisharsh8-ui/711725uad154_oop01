@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T10:35:55Z",
+  "generated_at": "2026-12-17T10:38:09Z",
   "installation_id": "71c0aae7-2074-47c3-bf7c-cce65abb4706",
   "integrity_flags": [],
-  "log_head_hash": "2664915b239fe45d24b44cff966475f80015942dd7b83018d76c3d3c6941a8d3",
-  "log_head_seq": 123,
-  "previous_commit": "42ad7dc99cc754222933b8860e69067b420822ad",
-  "previous_snapshot_hash": "d40bebf39e58b585c519708f1028646a521307be76e840c6129038c82996fcf6",
+  "log_head_hash": "3a78c04b3a42350599418f1aed3ffc6775caaaf5cc49250f863a28ea8a08b04a",
+  "log_head_seq": 127,
+  "previous_commit": "e542c0187c0b76e2df98c7c5c1baf5071ec5ee86",
+  "previous_snapshot_hash": "85e3f9f0bbefeaf77f2a8c9ecbaa893db0b95bf7165a603dc356a62849f612e3",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "731fc171-c930-4447-96df-d66a077aa0b7",
+  "snapshot_id": "92bb113c-dbb5-4d83-823a-60e53ccc5b96",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -708,7 +708,10 @@
         ],
         "activities_passed": 12,
         "activities_total": 15,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 8000,
+          "score": 4000
+        },
         "module_id": "m5-dunder-methods"
       },
       {

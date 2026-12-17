@@ -181,7 +181,7 @@
     {
       "module_id": "m5-dunder-methods",
       "title": "Special methods: making objects feel built-in",
-      "best_percent": null,
+      "best_percent": 50,
       "needed_percent": 60,
       "passed": false
     },
